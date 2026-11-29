@@ -2,16 +2,20 @@
 
 De plaatsen waar dit universum zich afspeelt.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Beauxbatons
 
-## VUL AAN
+Beauxbatons is een school voor magie in Frankrijk.
+Leerlingen uit Frankrijk en andere landen studeren hier.
+Harry kent deze school van de magische wedstrijd.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Klammfels
 
-## VUL AAN
+Klammfels ligt in Scandinavië. De precieze locatie is onbekend.
+Het is een school voor magie.
+Leerlingen uit verschillende landen studeren hier.
 
-VUL AAN
+## Zweinstein
 
-## VUL AAN
-
-VUL AAN
+Zweinstein ligt in Schotland.
+Het is de Hogeschool voor Hekserij en Hocus-Pocus.
+Het is belangrijk, omdat Harry hier magie leert te gebruiken.
