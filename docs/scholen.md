@@ -19,3 +19,5 @@ Durmstrang is een school voor heksen en tovenaars in het verre noorden van Europ
 Durmstrang nam deel aan het Toernooi van de Drie Tovenaars op Zweinstein. Viktor Krum was de kampioen van deze school. Hij was ook een bekende Zwerkbalspeler.
 
 De school stond ook bekend om leerlingen en leraren die geïnteresseerd waren in duistere magie. Igor Karkaroff was vroeger het schoolhoofd. Gellert Grindelwald was een bekende oud-leerling van Durmstrang.
+
+De leerlingen leren hier verschillende soorten magie.
